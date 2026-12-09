@@ -25,10 +25,10 @@
     ],
     "extra_charges": null,
     "discount": null,
-    "total": "293"
+    "total": "0"
   },
   "model": "none",
-  "seconds": 0.68,
+  "seconds": 0.86,
   "input_tokens": 0,
   "output_tokens": 0,
   "llm_calls": 0,

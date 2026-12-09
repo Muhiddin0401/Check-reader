@@ -44,13 +44,12 @@ except Exception:  # secrets.toml umuman yo'q bo'lsa Streamlit xato beradi
     pass
 
 METHODS = {
-    "vision": "Gemini Vision",
-    "ocr": "Tesseract OCR + Gemini",
-    "ocr_rules": "Tesseract + qoidalar (LLM'siz, bepul)",
+    "vision": "Gemini Vision (tavsiya etiladi)",
+    "ocr": "Tesseract OCR + Gemini (taqqoslash uchun)",
+    "ocr_rules": "Tesseract + qoidalar (kuchsiz bazaviy usul, faqat taqqoslash uchun)",
 }
 QUOTA_MSG = (
-    "⏳ Bugungi bepul Gemini limiti tugadi (kuniga ~20 so'rov). Ertaga qayta urinib ko'ring, "
-    "yoki hozir \"Tesseract + qoidalar\" usulini tanlang, u LLM ishlatmaydi. "
+    "⏳ Bugungi bepul Gemini limiti tugadi (kuniga ~20 so'rov). Ertaga qayta urinib ko'ring. "
     "Tayyor natijani ko'rish uchun \"Namuna chekni ko'rish\" tugmasini bosing."
 )
 BAR_COLOR = "#2a78d6"  # bitta seriya: bitta rang, legenda kerak emas
@@ -104,7 +103,11 @@ def spending_chart(df: pd.DataFrame):
 def page_read():
     st.title("🧾 Chek o'quvchi")
     with st.sidebar:
-        method = st.radio("Usul", list(METHODS), format_func=METHODS.get)
+        # Oddiy mehmon eng kuchsiz usulni tasodifan tanlamasligi uchun boshqa usullar yashirin.
+        compare = st.toggle("Boshqa usullar bilan taqqoslash", help="Baholashdagi bazaviy usullar: natijasi ancha yomonroq")
+        method = st.radio("Usul", list(METHODS), format_func=METHODS.get) if compare else "vision"
+        if method == "ocr_rules":
+            st.caption("⚠️ LLM'siz, faqat Tesseract va oddiy qoidalar. Telefon rasmlarida ko'pincha noto'g'ri o'qiydi.")
         self_correct = st.checkbox("Self-correction", value=True, help="Summa mos kelmasa, modeldan qayta so'raladi")
         cat_kind = st.radio("Kategoriyalash", ["LLM (zero-shot)", "Embedding"])
         if st.button("Tarixni tozalash"):
@@ -151,11 +154,13 @@ def page_read():
             for i, c in zip(r.items, cats)
         ]
         all_rows += rows
-        with st.expander(f"{name}: {r.store_name or 'do`kon noma`lum'}, {fmt(r.total)} {r.currency}", expanded=len(st.session_state.history) == 1):
+        with st.expander(f"{name}: {r.store_name or 'do‘kon noma’lum'}, {fmt(r.total)} {r.currency}", expanded=len(st.session_state.history) == 1):
             left, right = st.columns([1, 2])
             left.image(image, width="stretch")
             right.dataframe(pd.DataFrame(rows).drop(columns="Chek"), hide_index=True, width="stretch")
-            if r.total_matches():
+            if r.total == 0:
+                right.warning("⚠️ Chek jamisi (JAMI qatori) topilmadi, shuning uchun summa tekshirilmadi.")
+            elif r.total_matches():
                 right.success(f"✅ Mahsulotlar yig'indisi chek jamisiga teng: {fmt(r.total)} {r.currency}")
             else:
                 right.warning(f"⚠️ Yig'indi {fmt(r.items_sum())}, chekdagi jami {fmt(r.total)}. Tekshirib ko'ring.")
@@ -168,7 +173,10 @@ def page_read():
                 right.text_area("OCR matni", result.ocr_text, height=150)
 
     df = pd.DataFrame(all_rows)
-    st.subheader(f"Xarajatlar kategoriyalar bo'yicha (jami {fmt(Decimal(str(df['Summa'].sum())))} so'm)")
+    currencies = {res.receipt.currency for _, _, res, _ in st.session_state.history}
+    cur = currencies.pop() if len(currencies) == 1 else ""
+    # Bu mahsulot qatorlari yig'indisi: chegirma/soliq kirmaydi, shuning uchun chek jamisidan farq qilishi mumkin.
+    st.subheader(f"Xarajatlar kategoriyalar bo'yicha (mahsulotlar {fmt(Decimal(str(df['Summa'].sum())))} {cur})")
     st.altair_chart(spending_chart(df), width="stretch")
     with st.expander("Jadval ko'rinishida"):
         st.dataframe(df.groupby("Kategoriya", as_index=False)["Summa"].sum().sort_values("Summa", ascending=False), hide_index=True)
@@ -207,4 +215,8 @@ def page_label():
 
 
 page = st.sidebar.radio("Sahifa", ["Chekni o'qish", "Belgilash"])
-page_read() if page == "Chekni o'qish" else page_label()
+# Oddiy if/else: "a() if ... else b()" ifodasi Streamlit "magic" orqali ekranga "None" deb chiqib qolardi.
+if page == "Chekni o'qish":
+    page_read()
+else:
+    page_label()

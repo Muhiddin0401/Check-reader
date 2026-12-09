@@ -29,9 +29,10 @@ def test_chek_matnidan_mahsulot_va_jami():
     assert r.total == Decimal("91000") and r.total_matches()
 
 
-def test_jami_topilmasa_yigindi_olinadi():
+def test_jami_topilmasa_tekshiruv_aldanmaydi():
+    # Jami topilmasa 0 qoladi: yig'indini jami deb yozsak, tekshiruv doim "mos" chiqardi.
     r = parse_text("Non 4500\nSut 12000")
-    assert r.total == Decimal("16500")
+    assert r.total == 0 and not r.total_matches()
 
 
 def test_reader_llm_chaqirmaydi(image_path):

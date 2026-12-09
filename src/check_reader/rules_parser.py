@@ -29,7 +29,7 @@ PRICE_AT_END = re.compile(r"(?P<num>\d{1,3}(?:[.,' ]\d{3})+(?:[.,]\d{2})?|\d+(?:
 # Qator boshidagi miqdor: "1 ", "2x ", "1 X ".
 LEADING_QTY = re.compile(r"^\s*(?P<qty>\d{1,2})\s*[xX*]?\s+(?=\D)")
 
-TOTAL_WORDS = re.compile(r"\b(grand\s*total|total|jami|жами|итого|jumlah)\b", re.I)
+TOTAL_WORDS = re.compile(r"\b(grand\s*total|total|jami|жами|итого|jumlah|to.?lovga|тўловга)\b", re.I)
 SUBTOTAL_WORDS = re.compile(r"\b(sub\s*-?\s*total|subtotal|sub\s*ttl)\b", re.I)
 EXTRA_WORDS = re.compile(r"\b(tax|ppn|pb1|service|svc|srv|serv)\b", re.I)
 DISCOUNT_WORDS = re.compile(r"\b(disc|discount|diskon|chegirma|скидка)\b", re.I)
@@ -84,8 +84,11 @@ def parse_text(text: str) -> Receipt:
             if len(re.findall(r"[^\W\d_]", label)) >= 2 and qty > 0:
                 items.append(Item(name=label, quantity=qty, line_total=amount))
 
-    if total is None:  # jami topilmadi: mahsulotlardan hisoblaymiz (eng yaxshi taxmin)
-        total = (subtotal if subtotal is not None else sum((i.line_total for i in items), Decimal("0"))) + extra - discount
+    if total is None:
+        # Jami qatori topilmadi. Mahsulotlar yig'indisini "jami" deb yozish xavfli:
+        # unda summa tekshiruvi har doim "mos" chiqadi va axlat natija ham to'g'ri
+        # ko'rinadi. Shuning uchun 0 qoldiramiz: bu "jami o'qilmadi" degani.
+        total = subtotal + extra - discount if subtotal is not None else Decimal("0")
     return Receipt(
         items=items,
         total=total,

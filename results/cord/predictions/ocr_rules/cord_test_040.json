@@ -40,7 +40,7 @@
     "total": "5005"
   },
   "model": "none",
-  "seconds": 0.85,
+  "seconds": 0.88,
   "input_tokens": 0,
   "output_tokens": 0,
   "llm_calls": 0,
