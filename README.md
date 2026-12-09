@@ -101,6 +101,14 @@ uv run python -m check_reader.eval_categories                    # kategoriyalas
 uv run python -m check_reader.label                          # o'z cheklaringiz uchun qoralamalar
 ```
 
+## Onlayn demo (Streamlit Community Cloud)
+
+* Bog'liqliklar `uv.lock` dan o'rnatiladi, Tesseract esa `packages.txt` orqali (apt).
+* `GEMINI_API_KEY` repoda emas, Streamlit Cloud'ning **Secrets** bo'limida saqlanadi (`app.py` uni `st.secrets` dan o'qiydi).
+* Bepul tarif kuniga ~20 so'rov beradi. Shuning uchun ilovada limitsiz "Namuna chek" (oldindan saqlangan natija) va
+  LLM'siz "Tesseract + qoidalar" usuli bor. Limit tugasa, foydalanuvchiga tushunarli xabar chiqadi.
+* Namuna rasm `app/demo/cord_test_004.jpg`: CORD to'plamidan (naver-clova-ix/cord-v2, CC-BY-4.0).
+
 ## Loyiha tuzilishi
 
 ```

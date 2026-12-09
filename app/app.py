@@ -13,6 +13,7 @@ st.session_state'da saqlaymiz, aks holda ular har safar yo'qoladi.
 """
 
 import json
+import os
 import tempfile
 from decimal import Decimal
 from pathlib import Path
@@ -23,10 +24,35 @@ import streamlit as st
 
 from check_reader.categories import label
 from check_reader.categorize import EmbeddingCategorizer, LlmCategorizer
+from check_reader.base import ReadResult
 from check_reader.factory import make_reader
+from check_reader.gemini_llm import is_daily_quota
 from check_reader.schema import Receipt
 
-DATA = Path("data")
+ROOT = Path(__file__).resolve().parent.parent  # Streamlit Cloud'da ham ishlashi uchun to'liq yo'l
+DATA = ROOT / "data"
+DEMO = Path(__file__).resolve().parent / "demo"
+
+# Streamlit Cloud'da kalit repoda emas, "Secrets" bo'limida saqlanadi (st.secrets).
+# Kodning qolgan qismi os.environ'dan o'qiydi, shuning uchun secrets'ni u yerga ko'chiramiz.
+# Lokalda secrets fayli yo'q: unda .env ishlatiladi (gemini_llm.py ichida load_dotenv).
+try:
+    for key in ("GEMINI_API_KEY", "GEMINI_MODEL", "TESSERACT_LANGS"):
+        if key in st.secrets and not os.getenv(key):
+            os.environ[key] = str(st.secrets[key])
+except Exception:  # secrets.toml umuman yo'q bo'lsa Streamlit xato beradi
+    pass
+
+METHODS = {
+    "vision": "Gemini Vision",
+    "ocr": "Tesseract OCR + Gemini",
+    "ocr_rules": "Tesseract + qoidalar (LLM'siz, bepul)",
+}
+QUOTA_MSG = (
+    "⏳ Bugungi bepul Gemini limiti tugadi (kuniga ~20 so'rov). Ertaga qayta urinib ko'ring, "
+    "yoki hozir \"Tesseract + qoidalar\" usulini tanlang, u LLM ishlatmaydi. "
+    "Tayyor natijani ko'rish uchun \"Namuna chekni ko'rish\" tugmasini bosing."
+)
 BAR_COLOR = "#2a78d6"  # bitta seriya: bitta rang, legenda kerak emas
 
 st.set_page_config(page_title="Chek o'quvchi", page_icon="🧾", layout="wide")
@@ -40,6 +66,23 @@ def get_reader(method, self_correct):
 @st.cache_resource
 def get_categorizer(kind):
     return LlmCategorizer() if kind == "LLM (zero-shot)" else EmbeddingCategorizer()
+
+
+def load_demo():
+    """Oldindan saqlangan natija: mehmon Gemini limitini sarflamasdan natijani ko'radi."""
+    data = json.loads((DEMO / "cord_test_004.json").read_text(encoding="utf-8"))
+    result = ReadResult(
+        receipt=Receipt.model_validate(data["receipt"]),
+        method=data["method"] + " (oldindan saqlangan)",
+        model=data["model"],
+        seconds=data["seconds"],
+        input_tokens=data["input_tokens"],
+        output_tokens=data["output_tokens"],
+        llm_calls=data["llm_calls"],
+        corrected=data["corrected"],
+    )
+    image = (DEMO / "cord_test_004.jpg").read_bytes()
+    return "Namuna: CORD cheki (Indoneziya)", image, result, data["categories"]
 
 
 def fmt(x: Decimal) -> str:
@@ -61,13 +104,19 @@ def spending_chart(df: pd.DataFrame):
 def page_read():
     st.title("🧾 Chek o'quvchi")
     with st.sidebar:
-        method = st.radio("Usul", ["vision", "ocr"], format_func={"vision": "Gemini Vision", "ocr": "Tesseract OCR + Gemini"}.get)
+        method = st.radio("Usul", list(METHODS), format_func=METHODS.get)
         self_correct = st.checkbox("Self-correction", value=True, help="Summa mos kelmasa, modeldan qayta so'raladi")
         cat_kind = st.radio("Kategoriyalash", ["LLM (zero-shot)", "Embedding"])
         if st.button("Tarixni tozalash"):
             st.session_state.history = []
 
     st.session_state.setdefault("history", [])
+    st.caption(
+        "Chek rasmini yuklang: mahsulotlar, narxlar va xarajat kategoriyalari ajratiladi. "
+        "Demo bepul Gemini tarifida ishlaydi (kuniga ~20 so'rov), shuning uchun avval namunani ko'ring."
+    )
+    if st.button("👀 Namuna chekni ko'rish (limit sarflanmaydi)"):
+        st.session_state.history.append(load_demo())
     files = st.file_uploader("Chek rasmlarini yuklang", type=["jpg", "jpeg", "png", "webp"], accept_multiple_files=True)
 
     if files and st.button("O'qish", type="primary"):
@@ -79,10 +128,14 @@ def page_read():
                     tmp.write(f.getvalue())
                 try:
                     result = reader.read(tmp.name)
-                    cats = cat.categorize([i.name for i in result.receipt.items])
+                    try:
+                        cats = cat.categorize([i.name for i in result.receipt.items])
+                    except Exception as e:  # kategoriyalash ishlamasa ham o'qilgan chek yo'qolmasin
+                        cats = ["other"] * len(result.receipt.items)
+                        st.warning(QUOTA_MSG if is_daily_quota(e) else f"Kategoriyalash ishlamadi: {e}")
                     st.session_state.history.append((f.name, f.getvalue(), result, cats))
                 except Exception as e:
-                    st.error(f"{f.name}: {e}")
+                    st.error(QUOTA_MSG if is_daily_quota(e) else f"{f.name}: {e}")
                 finally:
                     Path(tmp.name).unlink(missing_ok=True)
 
@@ -98,12 +151,12 @@ def page_read():
             for i, c in zip(r.items, cats)
         ]
         all_rows += rows
-        with st.expander(f"{name}: {r.store_name or 'do`kon noma`lum'}, {fmt(r.total)} so'm", expanded=len(st.session_state.history) == 1):
+        with st.expander(f"{name}: {r.store_name or 'do`kon noma`lum'}, {fmt(r.total)} {r.currency}", expanded=len(st.session_state.history) == 1):
             left, right = st.columns([1, 2])
             left.image(image, width="stretch")
             right.dataframe(pd.DataFrame(rows).drop(columns="Chek"), hide_index=True, width="stretch")
             if r.total_matches():
-                right.success(f"✅ Mahsulotlar yig'indisi chek jamisiga teng: {fmt(r.total)} so'm")
+                right.success(f"✅ Mahsulotlar yig'indisi chek jamisiga teng: {fmt(r.total)} {r.currency}")
             else:
                 right.warning(f"⚠️ Yig'indi {fmt(r.items_sum())}, chekdagi jami {fmt(r.total)}. Tekshirib ko'ring.")
             right.caption(

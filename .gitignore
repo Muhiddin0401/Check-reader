@@ -15,3 +15,6 @@ results/embedding_cache.json
 
 # CORD: skript orqali yuklanadi, qayta tarqatilmaydi
 data/cord/
+
+# Streamlit maxfiy kalitlari (lokal)
+.streamlit/secrets.toml

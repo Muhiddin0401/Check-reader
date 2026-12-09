@@ -30,7 +30,14 @@ RETRYABLE_CODES = {429, 500, 502, 503, 504}
 REQUEST_TIMEOUT_MS = 120_000
 
 
+def is_daily_quota(e: Exception) -> bool:
+    """Kunlik limit tugadimi? (bepul tarifda kuniga ~20 so'rov). Buni kutib tuzatib bo'lmaydi."""
+    return isinstance(e, errors.APIError) and e.code == 429 and "PerDay" in str(e)
+
+
 def _is_retryable(e: Exception) -> bool:
+    if is_daily_quota(e):
+        return False  # ertangacha kutish ma'nosiz: darhol foydalanuvchiga aytamiz
     if isinstance(e, errors.APIError):
         return e.code in RETRYABLE_CODES
     # Tarmoq xatolari (ulanish uzildi, timeout): httpx kutubxonasining xatolari.

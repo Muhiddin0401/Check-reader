@@ -1,0 +1,44 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "ICE BLACKCOFFE",
+        "quantity": "2",
+        "unit_price": null,
+        "line_total": "82000"
+      },
+      {
+        "name": "AVOCADO COFFEE",
+        "quantity": "1",
+        "unit_price": "61000",
+        "line_total": "61000"
+      },
+      {
+        "name": "CHIKEN KATSU FF",
+        "quantity": "1",
+        "unit_price": "51000",
+        "line_total": "51000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": "19400",
+    "total": "174600"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 11.22,
+  "input_tokens": 1578,
+  "output_tokens": 134,
+  "llm_calls": 1,
+  "corrected": false,
+  "ocr_text": null,
+  "error": null,
+  "categories": [
+    "drinks",
+    "dairy",
+    "meat"
+  ],
+  "method": "vision"
+}
