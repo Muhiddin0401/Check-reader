@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "[oh i13.600",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "13000"
+      },
+      {
+        "name": "| ‘Ijubtotal",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "13006"
+      },
+      {
+        "name": "otal |",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "13000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "39006"
+  },
+  "model": "none",
+  "seconds": 0.6,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": ". wm\n+ 4 ce ree te en gg\naf rs en cs a . taba sl ee, _\n/* Cn a ee + 4} ar ar .\npene lesen gy\nJ ce torre cnn e e+ +--+ +e eee\n} ; .ubur Polos + Telur\n[oh i13.600 13.000\n| ‘Ijubtotal 13,006\n§ Jajak Fo -\notal | 13.000.\n",
+  "error": null
+}

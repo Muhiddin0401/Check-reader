@@ -1,0 +1,19 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [],
+    "extra_charges": null,
+    "discount": null,
+    "total": "0"
+  },
+  "model": "none",
+  "seconds": 0.45,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "4 Fovsée000 xt Rev 56.000 Fe\n<j Total, Rp. lig.o0a Be\n",
+  "error": null
+}

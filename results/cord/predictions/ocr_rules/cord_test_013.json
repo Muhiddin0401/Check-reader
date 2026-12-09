@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "; ft 2(",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "7"
+      },
+      {
+        "name": "po Ba ph. OD FOURNEY",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "2"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "9"
+  },
+  "model": "none",
+  "seconds": 0.97,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "oa 4 ey :\naN yw oF Lf Loe\nba ae oe G\nlth, z .\n-\n. aN\n. ; ft 2(7\nis)\nYs\npo Ba ph. OD FOURNEY 2 :\nTrAtyy LIAL? : i ; , oe\net i sere i ‘. .\nSs 3 72° $ _ “ nde OE ad af et | + i :\n| AMIMERAL CELAGS ax he\nTOTAL —— ats Ae 7, ben .\n“fats Taek tt Setinttn J ORTE ee\nDFE ) OY ps\nas sees CSRS Csi\nmeee . . Pad ty LAL P\\ Serer eaeton\n3 iG % & atonal i feces\n. MT iat al Ye ATF\nAL Yt esa . 33 Tm} ™al) $ SOT\nodes =F F ‘ Pee ates eee\nKET T ooo eo, se Pee\n- AN Ne NY : als hyn: ee ;\n. i ot Ns, Niu - tau | vas :\neae st 200 © ee CBJ ae\n. : . , a we 4 \" : s . = amd . . 7S, : sO one\n: , - - my . on v *. : : a\n. . . se ~ v . i .\ns, , OT . Sos\n; . , a . * Te , . , a - s\na, a , a - fi\n. ‘ ’ ' . . . . oo . . .\n+. 1¢ ‘ \"\n",
+  "error": null
+}

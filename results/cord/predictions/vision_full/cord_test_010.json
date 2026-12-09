@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": "Auntie Anne's",
+    "date": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "CINNAMON SUGAR",
+        "quantity": "1",
+        "unit_price": "17000.00",
+        "line_total": "17000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "17000"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 7.11,
+  "input_tokens": 1578,
+  "output_tokens": 128,
+  "llm_calls": 1,
+  "corrected": false,
+  "ocr_text": null,
+  "error": null
+}

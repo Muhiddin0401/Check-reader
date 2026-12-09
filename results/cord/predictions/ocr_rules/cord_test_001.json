@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "| J.STB PROMO",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "17500"
+      },
+      {
+        "name": "¥Y.B.BAT",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "46000"
+      },
+      {
+        "name": "¥Y.BASO PROM",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "27500"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "91000"
+  },
+  "model": "none",
+  "seconds": 0.46,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "veh a ,\nZa\n\n“jven\n\n+8\n\n| ‘To 48 OL,\n\n. | J.STB PROMO 17500\n¥Y.B.BAT 46000\n¥Y.BASO PROM 27500\nTOTAL 91000\nCASH 391000\n\ni , -\n",
+  "error": null
+}

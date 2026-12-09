@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "[REG] BLACK SAKURA",
+        "quantity": "1",
+        "unit_price": "45455",
+        "line_total": "45455"
+      },
+      {
+        "name": "COOKIE DOH SAUCES",
+        "quantity": "1",
+        "unit_price": "0",
+        "line_total": "0"
+      },
+      {
+        "name": "NATA DE COCO",
+        "quantity": "1",
+        "unit_price": "0",
+        "line_total": "0"
+      }
+    ],
+    "extra_charges": "4545",
+    "discount": null,
+    "total": "50000"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 7.05,
+  "input_tokens": 1578,
+  "output_tokens": 123,
+  "llm_calls": 1,
+  "corrected": false,
+  "ocr_text": null,
+  "error": null
+}

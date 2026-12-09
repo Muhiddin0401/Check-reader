@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "i. im, Sta Phe d2 g",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "3"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "3"
+  },
+  "model": "none",
+  "seconds": 0.76,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "|\na\n44\n>\nc\n‘a\n+\n~~ .\n$. ’\n. .\n2\nmy r. - = ; ero fo. we co. oe\ni. im, Sta Phe d2 g3\ny YON ou sa Wen Lie OLRIASREE!\n4 - 1 oe. ms ms we -t t= v lod fe\n7 . ? Ni i ' Wis. \\ . a . woe\n; bd pg eds Mn mie Tis day\n= 4! Piast sere ee) dat bel 2%, we ‘ei Sea\nTs os e,. ee we wt . Muse oe .\n2 : ivr 4 *e \\ Som: .\nvo wh 3 bid bred ?\ni if 4 ~~ .\nis Pays yas\n. BA OS Ae\nPe eee, - tm\nSe en be aS See\nSte dec ’ cy ’ ee cee s oan\nteil? og, tot ing & Pag \\ :\nSs .\n. h\n*) -\n",
+  "error": null
+}

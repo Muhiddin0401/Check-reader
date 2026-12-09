@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "Sere ee kj ae 4 “ ! a it. Pane",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "5"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "7"
+  },
+  "model": "none",
+  "seconds": 0.74,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "_ Oe, Tne Ne wave, “os\na. _ es . ~~ 7 eee. oo tated\na Mm Gre cae: i # ie. Get us ——\nSere ee kj ae 4 “ ! a it. Pane 5\n~aa om pee obebe bebe ——— -\nle AIR MINERAL. . *8, 181 _\n. i —_ =\n= SUBTOTAL ‘8,181 $o= 7\nSO ae, ie. i en\n",
+  "error": null
+}

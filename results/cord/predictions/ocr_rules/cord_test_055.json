@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "~L-APPLE CINNAMON PASTRY",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "22000"
+      },
+      {
+        "name": "ROYAL CHEESE TART",
+        "quantity": "2",
+        "unit_price": null,
+        "line_total": "32000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "54000"
+  },
+  "model": "none",
+  "seconds": 0.61,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "tptew pa. :\nen ree “rea Yy. !\n| MW) ey eas |\nCa os, COE\n| Sen mercewercaces saeccnns :\n: eG 5 Ot er@e -: >: » bh tee a Hinge '\nyy rs, | oe of b Heey\n~L-APPLE CINNAMON PASTRY 22,000 :\n2 ROYAL CHEESE TART 32,000 ,\nTOTAL... 54,000\nCARD =—iaés«&H, 1 |\n. r@eeoreree bee eedeye:\nrete eet Bs nese\nRe AE _\nBape ope EH egeme em begets |\n| aed |\n",
+  "error": null
+}

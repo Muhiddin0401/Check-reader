@@ -1,0 +1,50 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "Mean nwt. tweedy A",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "1"
+      },
+      {
+        "name": "Rg nin c4",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "5"
+      },
+      {
+        "name": "G tse asy - Aaa ‘oo os . +0 u a1, 4 ‘Erg ’ p",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "2"
+      },
+      {
+        "name": "new Pant nn shan “adie ealiatah S",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "92"
+      },
+      {
+        "name": "a 6, O08 |",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "14000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "5005"
+  },
+  "model": "none",
+  "seconds": 0.85,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "SSVI MSNA Maar osanmeianasetcscransr ris\nMean nwt. tweedy A 1 .\nwien ah. Let eT dh Al\nRg nin c4 05.\nt fot gw VID gee\nG tse asy - Aaa ‘oo os . +0 u a1, 4 ‘Erg ’ p 2\nSRHery Rens Orely panana,Plaza, yoke. kar\nnew Pant nn shan “adie ealiatah S92 .\nner pvoa ding, COI SOIR TGR a tt .\na 6, O08 | 14,000\nTOTAL £5,005\nC84 soy ne9\ncesuar . Te CAN\nCHANCE . ale 323\n. o\nbandh hel hinadetneets vad rsieithnbvehseb-et-pinalond aeheclin-dundacte tke te eT ae ee a\n0 Re Oo Be ee ae ntti nee Om aa Bee am Bs O& mevum ee ces act. weer mew ewre rs ce oo 88 os om\nScanned sith\neee GOMSCONNE .\n",
+  "error": null
+}

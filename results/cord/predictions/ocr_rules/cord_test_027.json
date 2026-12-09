@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "PKT AYAM 33 ,",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      },
+      {
+        "name": "GULAI OTAK",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "23000"
+      }
+    ],
+    "extra_charges": "5600",
+    "discount": null,
+    "total": "61600"
+  },
+  "model": "none",
+  "seconds": 0.49,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "PKT AYAM 33 ,000\nGULAI OTAK 23,000\n| 2.00:-TTEMS a,\nSUBTOTAL 56,000 -\nTAX 10h | 5,600\nTOTAL 61,800 F.\na TS Be tae! ved, Peds OF oa\n' aemwee Pe: | ;\n",
+  "error": null
+}

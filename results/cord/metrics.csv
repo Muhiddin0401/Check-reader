@@ -1,0 +1,2 @@
+config,description,n,item_precision,item_recall,item_f1,price_accuracy,strict_f1,total_accuracy,sum_consistent,perfect_receipt,ocr_ceiling,errors,avg_seconds,avg_input_tokens,avg_output_tokens,avg_llm_calls,usd_per_1000,model
+ocr_rules,Tesseract + regex qoidalari (LLM yo'q),50,0.4716981132075472,0.4,0.4329004329004329,0.58,0.2510822510822511,0.32,0.56,0.06,0.504,0,1.0774000000000001,0.0,0.0,0.0,0.0,none

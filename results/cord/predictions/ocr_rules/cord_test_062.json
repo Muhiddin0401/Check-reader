@@ -1,0 +1,19 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [],
+    "extra_charges": null,
+    "discount": null,
+    "total": "48000"
+  },
+  "model": "none",
+  "seconds": 0.48,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "C2\n\n| ate ‘er\n\ntwee te * ne os\n\n1 XXI JavaTea Wp ona\n\n1 Combo 2 20 nn .\nTOTAL 48 000\n\nASH 60.000.\n\nCHANGED 2, 000\nae are\n",
+  "error": null
+}

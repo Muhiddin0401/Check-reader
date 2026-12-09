@@ -1,0 +1,62 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "Chicken Maryland",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "4761900"
+      },
+      {
+        "name": "Cafe Latte 30303",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      },
+      {
+        "name": "Hot Chocolate Marshnallo 30303 .G",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      },
+      {
+        "name": "Mineral Water 12987",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      },
+      {
+        "name": "Lychee/Peach/Lemon/Hango 2£",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "374.09"
+      },
+      {
+        "name": "Chicken Maryland",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "47619.00"
+      },
+      {
+        "name": "10TH 365000",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      }
+    ],
+    "extra_charges": "68",
+    "discount": null,
+    "total": "128"
+  },
+  "model": "none",
+  "seconds": 0.61,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "Po fin\ney\nChicken Maryland 4761900\nCappucino (Hot/Iced) 30303 ..0n\nNaga Lychee Juice 34632 uu\nCafe Latte 30303 .00\nHot Chocolate Marshnallo 30303 .G0)\nChicken Cesar Salad 43290 .0G\nMineral Water 12987 .00\nMineral Water 12987 .Go\nLychee/Peach/Lemon/Hango 2£=374.09\nChicken Maryland 47619.00\nSubtotal] 316017 .60\nService Charge 9% + 43982 ..68\n10TH 365000 .00\n",
+  "error": null
+}

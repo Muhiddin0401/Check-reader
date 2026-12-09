@@ -1,0 +1,50 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "oH. re ee By Mh. 8",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "1"
+      },
+      {
+        "name": "s SAMGYOPSAL",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "2194000"
+      },
+      {
+        "name": "SUL LUNG TANG 4",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "75000"
+      },
+      {
+        "name": "MAKOLI",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "4400000"
+      },
+      {
+        "name": "VAT",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "38745"
+      }
+    ],
+    "extra_charges": "18450",
+    "discount": null,
+    "total": "426195"
+  },
+  "model": "none",
+  "seconds": 0.66,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "*,\noH. re ee By Mh. 8 1\nseer Vide otk on\n7 Mie Gi) Babee a\ns SAMGYOPSAL 2 194,000\nSUL LUNG TANG 4 75,000\nMAKOLI 4 400,000\nSub Total \"369,000\nService 18,450\nVAT 38,745\nDiscount - 0\nTOTAL 426,195\nif sreveseesnrnasens sere\n| _ Meebberet AD rE Dt ere 4 Masernthntt “\n",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "yy ee ee ce",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "7"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "7"
+  },
+  "model": "none",
+  "seconds": 0.6,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "acd er oo 7 Ht \"4 . De ; ;\nkbs THAT ICED TEA _ - cP\nee een aren er\n. yy ee ee ce 7 -\nwoe or Lo caer Ee\n: “f = . .\n",
+  "error": null
+}

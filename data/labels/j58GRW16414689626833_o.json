@@ -1,0 +1,26 @@
+{
+  "store_name": "ИП ООО \"MAGNIT\"",
+  "date": null,
+  "currency": "UZS",
+  "items": [
+    {
+      "name": "<A> BANAN KG",
+      "quantity": "0.242",
+      "unit_price": "14500",
+      "line_total": "3509"
+    },
+    {
+      "name": "SHERIN KOLBASA FARAH Y",
+      "quantity": "1",
+      "unit_price": "14000",
+      "line_total": "14000"
+    },
+    {
+      "name": "A'SU GAZLANMAGAN SUV Y",
+      "quantity": "1",
+      "unit_price": "3000",
+      "line_total": "3000"
+    }
+  ],
+  "total": "20509"
+}

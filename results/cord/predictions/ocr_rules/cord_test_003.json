@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "\\ DONAT GULA",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "11000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "11000"
+  },
+  "model": "none",
+  "seconds": 0.51,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "' | Rehery & Cove\n: ~ 08 Pang\n——— waruRKn at ———\nTo eh bs roby ia ob\n1K @11000\n\\ DONAT GULA 11,000\n1.00xITENS\nSUBTOTAL 11,000\nTOTAL 11,000\nCASH 11,000\nring Ae\n— nie eood | ot\n",
+  "error": null
+}

@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "ea “",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "1"
+      },
+      {
+        "name": ": Gur Eo TAT 5y",
+        "quantity": "3",
+        "unit_price": null,
+        "line_total": "288"
+      },
+      {
+        "name": "ade satity",
+        "quantity": "2",
+        "unit_price": null,
+        "line_total": "4"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "293"
+  },
+  "model": "none",
+  "seconds": 0.68,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "“9 EN ITT AE = ST Fes Wp mong ec gececne ene? “\n\n4\n\ny ~ j\n\n, - a”\n\n: x . “ 1\n\n‘ ‘ sso oem wi mc eo ee Sa td eS fe St tk et rl Hae le BO oe tt oh ne u\n\n, a : t ¢ |\n\n: . ea “ 1\n\n. ' 4, ARNEL PL a eri t em ot , soe tlh a\n3 : Gur Eo TAT 5y 288\noh : i PHO Bo TAL whol g ‘\ni ‘ sn onan *\n2 ade satity 4\n. -. i co broran\n\naes Payd a too mat : $\n. + eal vem ? Me ; : :\nam anne : ‘\n",
+  "error": null
+}

@@ -1,0 +1,74 @@
+{
+  "store_name": null,
+  "date": "04.01.2022",
+  "currency": "UZS",
+  "items": [
+    {
+      "name": "овощи-фрукты, огурцы рава вес.",
+      "quantity": "0.286",
+      "unit_price": "20400",
+      "line_total": "5834.40"
+    },
+    {
+      "name": "овощи-фрукты, помидоры розовый отбор 1кг",
+      "quantity": "0.534",
+      "unit_price": "15600",
+      "line_total": "8330.40"
+    },
+    {
+      "name": "хлебцы, Elmika, хрустящие столовые 110г",
+      "quantity": "1",
+      "unit_price": "5500",
+      "line_total": "5500"
+    },
+    {
+      "name": "овощи фрукты, яблоки Фуджи вес",
+      "quantity": "0.628",
+      "unit_price": "14400",
+      "line_total": "9043.20"
+    },
+    {
+      "name": "хлебцы, Elmika, хрустящие ржаные бородинские 110г",
+      "quantity": "1",
+      "unit_price": "5500",
+      "line_total": "5500"
+    },
+    {
+      "name": "молоко, Nestle, 3.2% 1л",
+      "quantity": "1",
+      "unit_price": "10500",
+      "line_total": "10500"
+    },
+    {
+      "name": "вафли, Krember, вечерние огни с шоколадным вкусом 300г",
+      "quantity": "1",
+      "unit_price": "9500",
+      "line_total": "9500"
+    },
+    {
+      "name": "сметана, Простоквашино, 20% 180г",
+      "quantity": "1",
+      "unit_price": "12000",
+      "line_total": "12000"
+    },
+    {
+      "name": "овощи-фрукты, морковь желтая 1кг",
+      "quantity": "0.302",
+      "unit_price": "3000",
+      "line_total": "906"
+    },
+    {
+      "name": "сыр, Черный принц, 1кг",
+      "quantity": "0.32",
+      "unit_price": "100000",
+      "line_total": "32000"
+    },
+    {
+      "name": "пакет, Green Apple, 1шт",
+      "quantity": "2",
+      "unit_price": "250",
+      "line_total": "500"
+    }
+  ],
+  "total": "99614.00"
+}

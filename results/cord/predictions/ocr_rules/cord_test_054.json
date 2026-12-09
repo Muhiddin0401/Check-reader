@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "| KACANG MERAH 10,000",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "7"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "10000"
+  },
+  "model": "none",
+  "seconds": 0.46,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "| KACANG MERAH 10,000 7\nSUBTOTAL 10 ,000\n: TOTAL 10,000 |\n4 CASH 10 ,000 |\n| Pere es ee\nee ee ripe bbe So\n",
+  "error": null
+}

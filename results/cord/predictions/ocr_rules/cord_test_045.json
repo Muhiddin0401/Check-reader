@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "ces 1 Rot! Keju Manis",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "7000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "7000"
+  },
+  "model": "none",
+  "seconds": 0.52,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "| ' =\n\\\na. - woe >\naurirt XN \\\nyr | 1 Lemon Tea (L). 2 z\n‘4 : 1 Mike & Ike Original 28 ON /\nanon 2 1 Mike & Berry 28. :\nces 1 Rot! Keju Manis. 7.000 |\n",
+  "error": null
+}

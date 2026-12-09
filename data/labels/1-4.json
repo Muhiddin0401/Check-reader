@@ -1,0 +1,23 @@
+{
+  "store_name": "\"OZIQ SERVIS\" МЧЖ",
+  "date": "07.01.2020",
+  "currency": "UZS",
+  "items": [
+    {
+      "name": "Шакар",
+      "quantity": "1",
+      "line_total": "4500"
+    },
+    {
+      "name": "Тухум",
+      "quantity": "10",
+      "line_total": "7500"
+    },
+    {
+      "name": "Нон",
+      "quantity": "1",
+      "line_total": "4500"
+    }
+  ],
+  "total": "77590"
+}

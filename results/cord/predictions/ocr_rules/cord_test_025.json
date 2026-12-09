@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "“1 TWIST STRAWBERRY DONUT",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "10000"
+      },
+      {
+        "name": "TLJ CROQUETTE",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "17000"
+      },
+      {
+        "name": "POTATO PEPPER BAGEL",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "16000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "0"
+  },
+  "model": "none",
+  "seconds": 0.6,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "EES Ce tO Gs atti inl emitted sdeatinehn\nPo byat hes Pint r\neT ra\nee Ye ee\n“tpiep bap\nHiei doug ped te\n“1 TWIST STRAWBERRY DONUT 10,000\n\n1 TLJ CROQUETTE 17,000\nPOTATO PEPPER BAGEL 16,000\nTOTAL 43 , 000\nCASH 50,000\nCHANGE = ©—»- 7,000\n",
+  "error": null
+}

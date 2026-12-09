@@ -1,0 +1,50 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "a 1 RedVelvet, Cheese Sic",
+        "quantity": "7",
+        "unit_price": null,
+        "line_total": "38000"
+      },
+      {
+        "name": "gi 1 Chicken Baked Rice",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "20000"
+      },
+      {
+        "name": "aa 1 Fish n Chips",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "65000"
+      },
+      {
+        "name": "Hushrowm Soup",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "35000"
+      },
+      {
+        "name": "yl . 1 Chamomile",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "24000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "281435"
+  },
+  "model": "none",
+  "seconds": 0.67,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "7 a 1 RedVelvet, Cheese Sic 38,000 :\ngi 1 Chicken Baked Rice 20 000\naa 1 Fish n Chips 65,000\n. . 1 Hushrowm Soup 35,000 .\n- yl . 1 Chamomile 24,000\n- ; } 1 Iced Tea - 20,000 on\noe { |. SUBTOTAL 838, 000\npy Service oP, BSO\n~ § =P . 25 000\n2 ' TOTAL | ~ 281,435.\n- | \"Coupon 100,000\ncach ee 200,000 ~\noe Change . —, 184565\n",
+  "error": null
+}

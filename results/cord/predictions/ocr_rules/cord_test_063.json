@@ -1,0 +1,44 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "Hibs e - kee Wtepere ie | ; . ib een",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "241"
+      },
+      {
+        "name": "Kopi Susu Kampung. x1 Wim",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "19000"
+      },
+      {
+        "name": "Kopi Susu Kampung. x2 Me",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "38000"
+      },
+      {
+        "name": "Subtctal = i” He",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "57000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "57000"
+  },
+  "model": "none",
+  "seconds": 0.55,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "Marsha AVL Mlerybesils Pedy Le\nHibs e - kee Wtepere ie | ; . ib een 241\nmeh ngatge FB sme Dy tenes\nKopi Susu Kampung. x1 Wim 19.000\n_ Ice\n\"Kopi Susu Kampung Less Ices QO\nKopi Susu Kampung. x2 Me 38.000\nIce\nSubtctal = i” He: 57.000\nTotal le 57.000\nCash | e+ 60.000\nChange he 3.000\n",
+  "error": null
+}

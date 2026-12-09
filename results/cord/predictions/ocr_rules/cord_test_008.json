@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "[REG] BLACK SAKURA",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "45455"
+      },
+      {
+        "name": "NATA DE COCO a 7",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      }
+    ],
+    "extra_charges": "4545",
+    "discount": null,
+    "total": "50000"
+  },
+  "model": "none",
+  "seconds": 0.54,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "‘ kaa | -\n1 [REG] BLACK SAKURA 45,455\nf 1 COOKIE DOH SAUCES OO\n1 NATA DE COCO a 7 0\nSubTotal. = (itsti(ti‘éOC«CS 48S\nPB1 (10%) 7 4545\nRounding ae\nTotal 50,000\nCardPayment > 90,000\n",
+  "error": null
+}

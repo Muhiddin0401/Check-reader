@@ -1,0 +1,19 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [],
+    "extra_charges": null,
+    "discount": null,
+    "total": "46000"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 23.72,
+  "input_tokens": 1382,
+  "output_tokens": 69,
+  "llm_calls": 2,
+  "corrected": false,
+  "ocr_text": "eee Feet pr neme cgaer ge a\n| TOTAL 46,000\nTASH 80,000\nCHANGE = 4,000\n",
+  "error": null
+}

@@ -1,0 +1,44 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "ey . ry ' O 2 idegit",
+        "quantity": "7",
+        "unit_price": null,
+        "line_total": "2"
+      },
+      {
+        "name": "SOTO KUDUS",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "42000"
+      },
+      {
+        "name": "ee",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      },
+      {
+        "name": "Serui Charge 57",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "11235"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "123585"
+  },
+  "model": "none",
+  "seconds": 0.58,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "7 ey . ry ' O 2 idegit. 2\n| re :\nfF the cg ee Fs\n1 Pecel Komplit + Nasi 45 bon :\n1 SOTO KUDUS 42 000\n2 Mineral Water ee .\nee 000\nSubtotal . Oe 350\nSerui Charge 57 11.235\nTotal 123.585\n",
+  "error": null
+}

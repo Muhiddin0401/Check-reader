@@ -1,0 +1,42 @@
+# pyproject.toml — loyihaning "pasporti".
+# Bu yerda loyiha nomi, Python versiyasi va kerakli kutubxonalar yoziladi.
+# `uv` shu faylni o'qib, virtual muhit yaratadi va paketlarni o'rnatadi.
+
+[project]
+name = "check-reader"
+version = "0.1.0"
+description = "Chek rasmlaridan mahsulot va narxlarni o'qish hamda ularni kategoriyalarga ajratish"
+requires-python = ">=3.10"
+dependencies = [
+    # Pydantic: ma'lumot sxemasini e'lon qilish va LLM qaytargan JSON'ni tekshirish uchun.
+    "pydantic>=2.7",
+    # Google'ning rasmiy Gemini SDK'si.
+    "google-genai>=2.33.0",
+    # .env faylidan API kalitni o'qish uchun.
+    "python-dotenv>=1.2.4",
+    # Rasmlarni ochish va kichraytirish uchun.
+    "pillow>=12.3.0",
+    "pytesseract>=0.3.13",
+    "streamlit>=1.65.0",
+    "numpy>=2",
+]
+
+[dependency-groups]
+# Faqat dasturchi uchun kerak bo'lgan paketlar (foydalanuvchiga kerak emas).
+dev = [
+    "pytest>=8",
+]
+eval = [
+    "huggingface-hub>=2.6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# Kodimiz "src/" papkasi ichida turadi ("src layout").
+packages = ["src/check_reader"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

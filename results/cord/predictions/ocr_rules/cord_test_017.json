@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "Goblins Mace 1 ~~\"",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "38600"
+      },
+      {
+        "name": "Chill Pepper 1",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "44000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "82600"
+  },
+  "model": "none",
+  "seconds": 0.53,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "wR et we _ .\n: [_— a\n=\nLF who. ot Se\nGoblins Mace 1 ~~\" 38 600 =\nMoxareliaHot = =2 38,000 mo\n: Dog\nChill Pepper 1 44,000 .\nCroquette . _\nCheese 1 44,000 : ne\nGroquette ~ .\nPlastik Amook = 4 0 ae\nPtaatik Putih { 0 ie\nTake Away\n. Subtotal 91,000 an ;\n“BR Discount (0) .\nTOTAL Rp. 91,000 , _\nDebit 91,000 a me\n",
+  "error": null
+}

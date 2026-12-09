@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": "A FUNG",
+    "date": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "BASO KUAH",
+        "quantity": "1",
+        "unit_price": "43636",
+        "line_total": "43636"
+      },
+      {
+        "name": "A.MINERAL GELAS",
+        "quantity": "1",
+        "unit_price": "3000",
+        "line_total": "3000"
+      }
+    ],
+    "extra_charges": "4664",
+    "discount": null,
+    "total": "51300"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 8.1,
+  "input_tokens": 1578,
+  "output_tokens": 104,
+  "llm_calls": 1,
+  "corrected": false,
+  "ocr_text": null,
+  "error": null
+}

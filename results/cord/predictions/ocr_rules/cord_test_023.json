@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "TWIST DWT. ~~«*S4,",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      },
+      {
+        "name": ") | REDBEAN BREAD = 9,000",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "9"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "63000"
+  },
+  "model": "none",
+  "seconds": 0.42,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": ": TWIST DWT. ~~«*S4, 000\n\n) | REDBEAN BREAD = 9,000 9\n\n| TOTAL 63,000 =\n\n| CASH 70,000 oe\nCHANGE 7,000 «=f\n",
+  "error": null
+}

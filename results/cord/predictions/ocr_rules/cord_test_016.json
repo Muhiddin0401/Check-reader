@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "Se, “ok ; er a al i ‘ty os oo 9 oN Lm 8 .. 4",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "2"
+      },
+      {
+        "name": "ian wae ike ae. 1: oo wae",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "2"
+      },
+      {
+        "name": "ay ee A we | en tr, , . A. ,> . : » noe “y A oy",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "4"
+  },
+  "model": "none",
+  "seconds": 1.94,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "woe, : . _, : . . ’ tr. a er 2 PN Fy\na Sots Do : or wor . of are al ree\nSG . Reig ‘ . to . ‘ r \"5, of oF eoae ag\not . roa. wy feo : Lea 7 a “47, Ft A Peas\nho, . . fe. t . 74 . | oar ne bo Led Bee\nSe, “ok ; er a al i ‘ty os oo 9 oN Lm 8 .. 4 2\nee pte ee ete a CAL AES\n.. . os - poe ye : 1 tA ey Ct Let\n* a ; oe hy ee es ee ee OEY Pes he :\nwae: oe, . ae a 1 a ead moby tte ea de\nye oa ‘ , . an Le POS A ae ee G pram yp ES at\nevr, © ie ; wel Joe, fm ; ae > pre det a Tat\nmee ay . F.\nSet ) + \" ,\nAy f f,\nLa, | Ho\nye ve b\nTen : a At bess:\n_ a es 4 « . on AS TS me\nTee gt t tire eS\nOT Tf ences ce enee emer mee cece econ e tee ee cee nee neeeeceeeeeeeeee SN oe\nc an IS , ae ese Rene cee e nem nwo eee eee ne ennee eemnwendennenmennneenece og rn\nrT : Dyan gets\nYq 1 [LG] BLACK SAKURA 59,091 Fs\nwe ey BO\nRel 1 LONGAN 0 kfsetr\n|, 1 ROASTED ALMOND 0 Bots\n“23m 1 VANGGO 0 oe\nnae . ne\neae 1 MINERAL WATER (bundling) 5k 4,545 arn\n: a7, Om a Fak 8 A Be SN 6 OM A SY ODO RS NO A Oh A om or _\nyy ‘* 34 Sub Total 63,636 LN,\n+, an\nLig PB1 (10%) 6,364 Boo:\nye . : -\ncacy Rounding @) me\nre : .\n/.24'4 Total 70,000 ff...\nwie @ Cash Payment 100,000 a\na i ae a\nyaa Change 30,000 _\nrf a alata achalasia alate thal eedhedeltetettedeeh LLL | . . ~\nian wae ike ae. 1: oo wae 2\n] Tye, ‘ : = ~\np, ee wf Oe 7 re A\nsap Are & 4 ey ‘ r tat ff f 7, *, . . ‘ ‘whee oN . . sos, See To\n¥ we: te ce ne \\ ) ra 2 * t boop , . , 7o 4 . “ Mls wo\nCe Rs eee Poe ers “ Le\nuN. ovr ae no af} me a sg . so an : . 7 o “ . . ‘ . tye _ os .\nwy we hee fap a AL on ew, te, Ce ‘ “ops . “. , et - to\nay ee A we | en tr, , . A. ,> . : » noe “y A oy . . - 0\n",
+  "error": null
+}

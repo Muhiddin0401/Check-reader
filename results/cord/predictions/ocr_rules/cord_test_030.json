@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "fret iz) 7",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "2864"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "0"
+  },
+  "model": "none",
+  "seconds": 0.45,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "JP Subtotal 8B, 634 -\nfret iz) 7 2,864 = |\n\n* Dine In Total | BL, S00\n. Ch =i (twsté<‘(S;tsté‘éSCSC*S*«S ON\n\n; hana oe | 18,500 f\n",
+  "error": null
+}

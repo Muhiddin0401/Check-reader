@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "BANABERRY FRESH CREAM CAK",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "230000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "230000"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 10.13,
+  "input_tokens": 1578,
+  "output_tokens": 64,
+  "llm_calls": 1,
+  "corrected": false,
+  "ocr_text": null,
+  "error": null
+}

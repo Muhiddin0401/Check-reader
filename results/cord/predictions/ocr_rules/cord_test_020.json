@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "{red curry beeT",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "67500"
+      },
+      {
+        "name": "MOPURCE GP 17, 7U",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "8"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "67508"
+  },
+  "model": "none",
+  "seconds": 1.07,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "nae y\nchin enya ign [ron seth mane on sore bk woes bien oien Wee sang gore o4Ne see aese eine atye aenmormn woes sare Hod wary cave {448 2010 1 o00d teak iat eae fied, ee singe Bae sem ome ,\n4 we teos ee bbe. ‘ La mrp\nB CBESe Auls Ret Be ge\nSs ; , t ad Pas EMSS\nwea bog oe 2 a rs a yde ; rie ee TES\nl garlic pepper pte | £? OAR\npeed pe eee ae ; - 3G Bg\n{red curry beeT . 67 500\na. . ” ood -\n4 opined diand ot iA TATE\n& phad Tigh 9 ui\n# wren dk apd ges .. AM” cr\nAosteamed fice, a7 Ad\nens ene veg ene en at my ee sin ori ut er eee 8 le tee see teen tna SPN EOtD eho tke. beh Oot OnsT eben Fite. Eee Feme teem eS\n(PYIne TAT Al : mere oF Meet\n. BURP . wend q GLEE\nSom ated ee et , eeTE TE\nMOPURCE GP 17, 7U8\n’ > My We ad em” wee a\nary of oe 2% ;\nBidéa § By - 4g Sk\nsoe ere we enna te ecg ast stam wa rir etm tren memset re\nth oH at “* *? \"7 Ee\nTOTAL eb? _ Poe\neg Re RASS A ARRAS ASST TE AAAS RASS SRS\nps we in orn sien sr gm ah oe ww te ant tn sag ssens save hap eee tee” :\n. “ey .\n. \\\n. y . ; . |\nff A .\n",
+  "error": null
+}

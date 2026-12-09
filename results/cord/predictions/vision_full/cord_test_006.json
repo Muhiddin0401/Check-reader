@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "store_name": "Tous Les Jours",
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "EGG TART",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "13000"
+      },
+      {
+        "name": "CHOCO CUSTARD PASTRY",
+        "quantity": "2",
+        "unit_price": null,
+        "line_total": "24000"
+      },
+      {
+        "name": "REDBEAN BREAD",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "9000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "46000"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 7.35,
+  "input_tokens": 1578,
+  "output_tokens": 209,
+  "llm_calls": 1,
+  "corrected": false,
+  "ocr_text": null,
+  "error": null
+}

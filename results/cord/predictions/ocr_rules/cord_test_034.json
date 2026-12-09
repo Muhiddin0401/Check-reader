@@ -1,0 +1,44 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "ish Orek Saxba] #atah. 8",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "5.00"
+      },
+      {
+        "name": "Pajak (108)",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "8500"
+      },
+      {
+        "name": "Taal",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "100000"
+      },
+      {
+        "name": "cenbali",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "6.50"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "108511.50"
+  },
+  "model": "none",
+  "seconds": 0.54,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "ee eee te\n= ry oce :\n\nish Orek Saxba] #atah. 8 5.00\n\nvamur Goreng 210 ED\n\nPajak (108). 8.500\n\nTaal. 100.000\n\ncenbali 6.50\n",
+  "error": null
+}

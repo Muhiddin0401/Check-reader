@@ -1,0 +1,26 @@
+{
+  "store_name": "UCHTI SAVDO MChJ",
+  "date": "19.10.2026",
+  "currency": "UZS",
+  "items": [
+    {
+      "name": "Вода, 1,5 л",
+      "quantity": "2",
+      "unit_price": "4500",
+      "line_total": "9000"
+    },
+    {
+      "name": "Рис, 1 кг",
+      "quantity": "1",
+      "unit_price": "22000",
+      "line_total": "22000"
+    },
+    {
+      "name": "Йогурт, 200 г",
+      "quantity": "2",
+      "unit_price": "8000",
+      "line_total": "16000"
+    }
+  ],
+  "total": "47000"
+}

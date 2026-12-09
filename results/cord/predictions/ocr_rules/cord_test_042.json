@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "a 1 Chicken HCC, 1Pcs",
+        "quantity": "7",
+        "unit_price": null,
+        "line_total": "15000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "15000"
+  },
+  "model": "none",
+  "seconds": 0.67,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "ORE re RR Le ek TRAIT So TS ge Ege Ei gh\nOS an LO snes\n7 a 1 Chicken HCC, 1Pcs 15.000 :\nio Sub Total 15,000 ft\n\nae Cast 50,000 | i\neee ee\n",
+  "error": null
+}

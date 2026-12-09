@@ -1,0 +1,17 @@
+# Maxfiy kalitlar hech qachon GitHub'ga chiqmasligi kerak
+.env
+
+# Python avtomatik yaratadigan fayllar
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual muhit (har kim o'zida qayta yaratadi)
+.venv/
+
+# Tekshirilmagan qoralamalar va embedding keshi
+data/drafts/
+results/embedding_cache.json
+
+# CORD: skript orqali yuklanadi, qayta tarqatilmaydi
+data/cord/

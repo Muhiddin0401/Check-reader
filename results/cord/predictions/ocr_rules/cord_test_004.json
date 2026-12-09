@@ -1,0 +1,44 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": ") . ar a",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "7"
+      },
+      {
+        "name": "\\ iw eek ‘ of “",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "4"
+      },
+      {
+        "name": "ee i",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "960"
+      },
+      {
+        "name": "\\ ON",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "5"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "976"
+  },
+  "model": "none",
+  "seconds": 0.64,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": ")9C 3 a\n\\ nel \\ _-\nyn. OS\n) . ar a 7\nVv ; ’ . w \\ x . ae ws.\n\\ . vs . Ne a 2 oan a (\nal UI A cancgsendy ace tenecnnesnnamesenpegeees\nSP St pee are 7. po .\n AMOCADD COREE Ek gt cag\n\\ iw eek ‘ of “4\n—_ een, 3 aa Nahas\nee i960\n\\ ON 5 “\n| Ie\n",
+  "error": null
+}

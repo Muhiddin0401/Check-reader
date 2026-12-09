@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "COPIA 1 /6B 1",
+        "quantity": "4",
+        "unit_price": null,
+        "line_total": "18000.00"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "63000.00"
+  },
+  "model": "none",
+  "seconds": 0.59,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "SD eg hbespe eb aeeb tbe ged eebebet TE\n\"Bee pet rec ees tt ee te at 4 mo\nSe a ee | | rr\n-¥ COPIA 1 /G8 1 ~ 45,000.00 | |\n“4 2100282000358 — ; 45,000.00 | |\n“Y PLASTIC BAG REO CENTRAL ST 1 0.00 a}\n4, 9100544260074 | 0.00  F\n4 COPIA 1 /6B 1 18,000.00 |\n{2100252000358 18,000.00 }\nTotal — 63,000.00 :\nTotal discount =. 0.00\n| Total quantity. . - 3\nCard Payment DEBIT CARD —\n",
+  "error": null
+}

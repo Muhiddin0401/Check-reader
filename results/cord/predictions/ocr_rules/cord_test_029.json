@@ -1,0 +1,56 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "mn i 8 be toe me ote ee pee te",
+        "quantity": "4",
+        "unit_price": null,
+        "line_total": "3"
+      },
+      {
+        "name": "BCA FROMO © 1",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "54455"
+      },
+      {
+        "name": "~t-4BURA UDON SPICY 1",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "0"
+      },
+      {
+        "name": "SKEWERED SHUMAI 1",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "12727"
+      },
+      {
+        "name": "EBI TEMPURA 1",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "13636"
+      },
+      {
+        "name": "KITSUNE UDON (KIDS) 1",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "28182"
+      }
+    ],
+    "extra_charges": "13264",
+    "discount": null,
+    "total": "132636"
+  },
+  "model": "none",
+  "seconds": 0.67,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "mee ce owttr i cg a\n; Boy. me nn ie 1. samt ¥\n| ceceteeneetene Oh Aen Femme .\n4 mn i 8 be toe me ote ee pee te. 3\nGo oma wed “bken ¥ . ;\nCOLD OCHA i io,s59 fF\nBCA FROMO © 1 54,455\n- ~t-4BURA UDON SPICY 1 0 .\n'-KAKE UDON 1 o Ud\nSKEWERED SHUMAI 1 12,727 |.\nSKEWERED TOFU ROLL 1 12,727. |.\nEBI TEMPURA 1 13,636\nKITSUNE UDON (KIDS) 1 28,182\nSUB; TOTAL 132,636 |\nRESTAURANT TAX 13,264\nGRAND TOTAL\n~BCA EDC [145,900] 145,900\n",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": "Dynamic Bakery & Cake",
+    "date": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "DONAT GULA",
+        "quantity": "1",
+        "unit_price": "11000",
+        "line_total": "11000"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "11000"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 109.45,
+  "input_tokens": 1578,
+  "output_tokens": 122,
+  "llm_calls": 1,
+  "corrected": false,
+  "ocr_text": null,
+  "error": null
+}

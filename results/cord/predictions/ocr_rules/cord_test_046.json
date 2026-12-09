@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "OS - 2 Totals 40,000",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "7"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "7"
+  },
+  "model": "none",
+  "seconds": 0.6,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "nko, .\n; ne er ae\noye ee ae\n- ; : 1X §-Bubble Milk Tea ¥ @20,000 20,000 | ya\n: yo 100K { oo\n. _ 4 >> 1X S-Caramel Milk Tea €20,000 20,000. . :\ni i ee!) on, oo\nOS - 2 Totals 40,000 7\n. oe ce Cash: . , 40,000 _\"\n_ plimtitiaiadl aaa 22 TIOT F Teese eee\n",
+  "error": null
+}

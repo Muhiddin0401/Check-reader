@@ -1,0 +1,25 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "TRAD KY TOAST CARTE",
+        "quantity": "1.00",
+        "unit_price": "28182",
+        "line_total": "28182"
+      }
+    ],
+    "extra_charges": "2818",
+    "discount": null,
+    "total": "31000"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 43.33,
+  "input_tokens": 1115,
+  "output_tokens": 77,
+  "llm_calls": 1,
+  "corrected": false,
+  "error": null
+}

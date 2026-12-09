@@ -1,0 +1,19 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [],
+    "extra_charges": null,
+    "discount": null,
+    "total": "63000"
+  },
+  "model": "none",
+  "seconds": 0.5,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": "} evry aaa\n\nRly | so\nPoke eg me, ody |\n\n1 Lemon Tea (L) 25. 000 a\n1 Carame} Small 38. 000 ; :\n\n| TOTAL 63.000 -\nene\nCASH 70. 000 bo\n\n~ CHANGED 7,000 Bo\n",
+  "error": null
+}

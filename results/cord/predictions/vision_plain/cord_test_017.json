@@ -1,0 +1,55 @@
+{
+  "receipt": {
+    "store_name": "삼진어묵",
+    "date": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Goblin's Mace",
+        "quantity": "1",
+        "unit_price": "25000.00",
+        "line_total": "25000.00"
+      },
+      {
+        "name": "Mozarella Hot Dog",
+        "quantity": "2",
+        "unit_price": "19000.00",
+        "line_total": "38000.00"
+      },
+      {
+        "name": "Chili Pepper Croquette",
+        "quantity": "1",
+        "unit_price": "14000.00",
+        "line_total": "14000.00"
+      },
+      {
+        "name": "Cheese Croquette",
+        "quantity": "1",
+        "unit_price": "14000.00",
+        "line_total": "14000.00"
+      },
+      {
+        "name": "Plastik Amook",
+        "quantity": "1",
+        "unit_price": "0.00",
+        "line_total": "0.00"
+      },
+      {
+        "name": "Plastik Putih Take Away",
+        "quantity": "1",
+        "unit_price": "0.00",
+        "line_total": "0.00"
+      }
+    ],
+    "extra_charges": null,
+    "discount": "0.00",
+    "total": "91000.00"
+  },
+  "model": "gemini-3.5-flash",
+  "seconds": 10.44,
+  "input_tokens": 1079,
+  "output_tokens": 257,
+  "llm_calls": 1,
+  "corrected": false,
+  "error": null
+}

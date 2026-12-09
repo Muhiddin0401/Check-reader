@@ -1,0 +1,32 @@
+{
+  "receipt": {
+    "store_name": null,
+    "date": null,
+    "currency": "UZS",
+    "items": [
+      {
+        "name": "Propolis Cair1 = s2",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "6000"
+      },
+      {
+        "name": "oo - 4 . . : as a ,",
+        "quantity": "1",
+        "unit_price": null,
+        "line_total": "6"
+      }
+    ],
+    "extra_charges": null,
+    "discount": null,
+    "total": "6006"
+  },
+  "model": "none",
+  "seconds": 0.75,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_calls": 0,
+  "corrected": false,
+  "ocr_text": ". at ~\n; | ied a! ; -\non 1. ws oN ’ a ;\n: . “4 { . ' to. ,\ndnct Qreeyeiesteennsn-eprmmemapetethe end be0 puma nat ete heem eit ob tnitee Ot Ot DO tthe ene DON PEPG AN TOf CEP OTE TOUS +O 90 6 Oye ROME OT TE TE ST LD,\n‘ mare ererinennn manner ite E\nPropolis Cair1 = s2.6000\n156000 | | ae\nSub Total = geen\nUD {Ola | ,\n| : 146000 .\n. ; a . ,\nKembalian . Rp.o -\nan ' ' 4 ? a t t : _\n; , . 7 exe a? i ‘ 1 i ;\noo - 4 . . : as a , - 6\ntole el: on LoS oot LL. “be Soe aan = ae: > . Selon ag.\nOTe sae gt Pl. = Fis a LS 2h ae a ne oe\n",
+  "error": null
+}
